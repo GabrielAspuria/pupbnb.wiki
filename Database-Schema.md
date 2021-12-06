@@ -35,6 +35,7 @@
 | communication  | int           | not null              |
 | value          | int           | not null              |
 | experience     | text          | not null              |
+| imgUrl         | text          |                       |
 | createdAt      | datetime      | not null              |
 | updatedAt      | datetime      | not null              |
 
