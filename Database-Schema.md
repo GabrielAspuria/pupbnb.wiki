@@ -19,6 +19,7 @@
 | features       | text          | not null              |
 | price          | int           | not null              |
 | photos         | text          |                       |
+| rating         | int           | not null              |
 | createdAt      | datetime      | not null              |
 | updatedAt      | datetime      | not null              |
 
