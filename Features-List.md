@@ -1,4 +1,4 @@
-# 1. New Account Creation, Login/Signup
+# 1. User Auth
 * User can log in, log out, and sign up
 * Demo user available
 * Logging in redirects you to home page
