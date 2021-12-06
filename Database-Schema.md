@@ -13,24 +13,30 @@
 | Column name    | Data Type     | Details               |
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
+| userId         | int           | not null, foreign key |
 | name           | string        | not null              |
 | description    | text          | not null              |
 | features       | text          | not null              |
-| imgUrl         | text          |                       |
-| reviews        | text          |                       |
-| reviewId       | int           | not null, foreign key |
+| price          | int           | not null              |
+| photos         | text          |                       |
 | createdAt      | datetime      | not null              |
 | updatedAt      | datetime      | not null              |
 
-* `reviewId` references `Reviews` table
+* `userId` references `Users` table
 
 ## Reviews
 | Column name    | Data Type     | Details               |
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
 | userId         | int           | not null, foreign key |
-| rating         | int           | not null              |
+| spotId         | int           | not null, foreign key |
+| cleanliness    | int           | not null              |
+| accuracy       | int           | not null              |
+| communication  | int           | not null              |
+| value          | int           | not null              |
+| experience     | text          | not null              |
 | createdAt      | datetime      | not null              |
 | updatedAt      | datetime      | not null              |
 
+* `spotId` references `Spots` table
 * `userId` references `Users` table
