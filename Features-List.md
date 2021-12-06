@@ -20,4 +20,5 @@
   * accuracy: rating for how well the description + photos correspond to the actual spot experience
   * communication: rating for how well the communication between pup and owner of spot
   * value: rating for the price value to spot being worth
+* Logged in user may upload photos of their experience
 
